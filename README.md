@@ -51,6 +51,7 @@ Remove this comment's opening and closing marks once you have real projects to s
 ## 📫 Let's Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Parveen-Sayyed3690)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/parveen-sayyed-48b418366/)
 
 <!-- Add your links, then move these lines out of the comment:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](your-linkedin-url)
