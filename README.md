@@ -1,4 +1,4 @@
-![Parveen Sayyed - Prompt Engineer](github-banner.png)
+![Parveen Sayyed - Prompt Engineer](Parveen%20Sayyed-Prompt%20Engineer)
 # Hey there! 👋 I'm Parveen Sayyed
 
 ### Aspiring Prompt Engineer | AI Enthusiast | Python Developer
